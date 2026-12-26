@@ -22,4 +22,4 @@ In my free time, I’m usually playing online chess (especially bullet 3+2) ♟�
 
 
 ## 🌐 Visit My Website
-👉 https://sersawy.online/
+👉 https://abdelrhmansersawy.github.io/
